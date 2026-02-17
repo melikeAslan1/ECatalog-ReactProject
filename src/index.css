@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================= */
+/* DESIGN SYSTEM COMPONENTS  */
+/* ========================= */
+
+.container-custom {
+  @apply max-w-6xl mx-auto px-6;
+}
+
+.navbar {
+  @apply bg-slate-900 text-white px-8 py-4 flex justify-between items-center shadow-md;
+}
+
+.nav-link {
+  @apply hover:text-green-400 transition duration-200;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition duration-300;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg transition duration-200 font-medium;
+}
+
+.btn-primary {
+  @apply bg-green-500 text-white hover:bg-green-600;
+}
+
+.btn-danger {
+  @apply bg-red-500 text-white hover:bg-red-600;
+}
+
+.input {
+  @apply w-full border border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400;
+}
+
+.page-bg {
+  @apply min-h-screen bg-gray-100;
+}
+.detail-card {
+  @apply bg-white rounded-2xl shadow-lg p-8 max-w-2xl mx-auto mt-10;
+}
+
+.detail-label {
+  @apply text-gray-500 text-sm;
+}
+
+.detail-value {
+  @apply text-lg font-medium text-slate-800;
+}
+
